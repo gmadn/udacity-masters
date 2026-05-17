@@ -1,0 +1,11 @@
+Transformational AI: Analyzing Ecommerce Large Datasets for Machine Learning
+Completed by: Rajeev Nayar
+—————————————-
+
+Question 1: reviews_df.describe
+Question 2: Top 5 rows of the data set
+Question 3: Changed the max_columns,width and max_column_width
+Question 4: This is a list of all the metadata collected vs. Reviews were about the customer reviews for various products
+Question 5: Dataframe.info()
+Question 6: Lot of products at the low end of the price. A huge gap in product offerings between 200 and 1000 Question answered! You wrote: Lot of products at the low end of the price. A huge gap in product offerings between 200 and 1000
+Question 7: Most of the top rated products are the lower end of the price range. There are very few higher rated products greater than $50 Question answered! You wrote: Most of the top rated products are the lower end of the price range. There are very few higher rated products greater than $50
